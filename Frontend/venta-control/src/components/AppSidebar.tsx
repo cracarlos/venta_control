@@ -62,10 +62,10 @@ export function AppSidebar() {
             <SidebarMenu>
                 <SidebarMenuItem key="inventarios-produtos">
                     <SidebarMenuButton asChild>
-                        <a href="#">
-                        <Barcode />
-                        <span>Productos</span>
-                        </a>
+                        <Link to={"/products"}>
+                          <Barcode />
+                          <span>Productos</span>
+                        </Link>
                     </SidebarMenuButton>
                 </SidebarMenuItem>
             </SidebarMenu>
